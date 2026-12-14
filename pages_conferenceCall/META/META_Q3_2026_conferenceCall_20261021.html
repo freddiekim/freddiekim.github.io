@@ -1,0 +1,304 @@
+<!--
+type: 자료
+status: 초안
+updated: 2026-11-25
+source: https://finance.yahoo.com/quote/META/earnings/META-Q3-2026-earnings_call-718643.html
+security: 사내
+-->
+<!DOCTYPE html>
+<html class="document-reader" lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>META 3분기 2026 어닝콜 요약</title>
+<style>
+:root {
+  --bg: #f4efe6;
+  --card: #fffaf0;
+  --text: #243036;
+  --muted: #6f756e;
+  --accent: #d97941;
+  --green: #7f8f68;
+  --bluegray: #5d7285;
+  --risk: #c95b4a;
+  --line: #ded4c3;
+  --grid: #e7ddcc;
+  --teal: #5f9ea0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 system-ui, "Malgun Gothic", sans-serif; padding: 40px 18px; }
+.wrap { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 28px; margin: 4px 0 6px; letter-spacing: -.4px; }
+h2 { font-size: 18px; margin: 0 0 10px; }
+.kick { font-size: 12px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 22px 0; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin: 4px 0; }
+.card table { width: 100%; border-collapse: collapse; }
+.card th { text-align: left; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 0 10px 8px 0; }
+.card td { border-bottom: 1px solid var(--grid); padding: 8px 10px 8px 0; vertical-align: top; }
+.tag-up { color: var(--green); font-weight: 700; }
+.tag-down { color: var(--risk); font-weight: 700; }
+.note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.qa { border-top: 1px solid var(--grid); padding: 12px 0; }
+.qa:first-of-type { border-top: 0; padding-top: 0; }
+.qa .who { font-size: 12px; font-weight: 700; color: var(--bluegray); }
+.qa .q { margin: 4px 0; font-weight: 700; }
+.qa .a { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--accent); }
+.qa .topic { display: inline-block; font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 22px 0;
+}
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+}
+.tabs .active {
+  color: var(--text);
+  border: 2px solid var(--bluegray);
+  border-radius: 10px;
+  padding: 5px 10px;
+  background: rgba(93,114,133,0.10);
+}
+.mini-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.mini-chart h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.mini-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+.zero {
+  stroke: var(--text);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+.bar-negative { fill: var(--risk); }
+.bar-positive { fill: var(--bluegray); }
+.bar-revenue { fill: var(--accent); }
+.bar-shares { fill: var(--teal); }
+.bar-outline {
+  fill: none;
+  stroke-width: 2.5;
+  stroke: currentColor;
+}
+.bar-label {
+  font-size: 11px;
+  font-weight: 800;
+  fill: var(--text);
+}
+.axis-label {
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--muted);
+}
+@media (max-width: 900px) {
+  .mini-chart-grid { grid-template-columns: 1fr; }
+  .chart-header { align-items: flex-start; flex-direction: column; }
+}
+</style>
+<link rel="stylesheet" href="/css/document-reader.css?v=20261104">
+<script src="/js/document-reader.js?v=20261104" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kick">어닝콜 요약 · 전문 번역이 아닌 요약</div>
+<h1>메타 플랫폼스 (META) 2026년 3분기 어닝콜 요약</h1>
+<div class="meta">콜 일시 2026-10-21 (EDT 오후 4:30) · 발언자 마크 저커버그(CEO), 수전 리(CFO), 롭 베그니(IR 이사) · 출처 <a href="https://finance.yahoo.com/quote/META/earnings/META-Q3-2026-earnings_call-718643.html">Yahoo Finance</a></div>
+
+<section class="card">
+  <h2>한눈에 보기</h2>
+  <ul>
+    <li>매출 646억 달러(전년 대비 +26%). 광고 매출 +26%, 노출 +10%, 광고 단가 +14%.</li>
+    <li>총비용 516억 달러(+68%)에 2026년 8월 주 검찰총장 합의 관련 99억 달러 법적 비용이 포함되어 GAAP 영업이익은 130억 달러(-37%), 영업이익률 20%. 이 비용을 빼면 영업이익은 +11%.</li>
+    <li>개인 에이전트 "Muse"가 핵심 화두: 미국·캐나다에서 1,000만 명 이상 설정. 컴퓨트 비용 효율을 1년 안에 10배 이상 개선하겠다고 함. 4분기 매출 가이던스 730억~760억 달러.</li>
+  </ul>
+</section>
+
+<section class="chart-card">
+  <div class="chart-header">
+    <h2 style="margin:0">3분기 성장률 (전년 동기 대비, %)</h2>
+    <div class="tabs"><span class="active">2026 3분기</span><span>전년 동기 대비</span></div>
+  </div>
+  <div class="mini-chart-grid">
+    <div class="mini-chart">
+      <h3>전년 대비 증가율 (%)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="전년 대비 증가율">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-revenue" x="20" y="30" width="50" height="110" rx="4"/>
+        <text class="bar-label" x="45" y="24" text-anchor="middle">+26%</text>
+        <text class="axis-label" x="45" y="158" text-anchor="middle">총매출</text>
+        <rect class="bar-revenue" x="90" y="30" width="50" height="110" rx="4"/>
+        <text class="bar-label" x="115" y="24" text-anchor="middle">+26%</text>
+        <text class="axis-label" x="115" y="158" text-anchor="middle">광고매출</text>
+        <rect class="bar-positive" x="160" y="97.8" width="50" height="42.2" rx="4"/>
+        <text class="bar-label" x="185" y="92" text-anchor="middle">+10%</text>
+        <text class="axis-label" x="185" y="158" text-anchor="middle">광고 노출</text>
+        <rect class="bar-positive" x="230" y="80.8" width="50" height="59.2" rx="4"/>
+        <text class="bar-label" x="255" y="75" text-anchor="middle">+14%</text>
+        <text class="axis-label" x="255" y="158" text-anchor="middle">광고 단가</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>이번 분기 실적</h2>
+  <table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>총매출</td><td>646억 달러, <span class="tag-up">+26%</span> (환율 중립 기준도 +26%)</td></tr>
+    <tr><td>앱 패밀리(FoA) 매출</td><td>642억 달러 <span class="tag-up">+26%</span>. 광고 631억 달러(+26%), 기타 11억 달러(+59%, WhatsApp 유료 메시징·구독)</td></tr>
+    <tr><td>광고 노출 / 단가</td><td>노출 +10%, 평균 광고 단가 +14% (광고 성과 개선과 거시 환경 개선, 저수익 지면·지역 노출 증가가 일부 상쇄)</td></tr>
+    <tr><td>리얼리티 랩스 매출</td><td>4.43억 달러, <span class="tag-down">-6%</span> (Quest 판매 감소, AI 안경 매출은 강한 성장)</td></tr>
+    <tr><td>총비용</td><td>516억 달러, <span class="tag-down">+68%</span> (법적 비용, 인프라 비용, 제3자 AI 토큰 비용. 99억 달러 합의 비용 포함)</td></tr>
+    <tr><td>GAAP 영업이익</td><td>130억 달러, <span class="tag-down">-37%</span>, 영업이익률 20%. 법적 비용 제외 시 +11%</td></tr>
+    <tr><td>순이익 / EPS</td><td>99억 달러 / 주당 3.83달러. 세율 24%(전망치 상회, 비공제 법적 비용 영향)</td></tr>
+    <tr><td>설비투자(CapEx)</td><td>349억 달러 (금융리스 원금 상환 포함)</td></tr>
+    <tr><td>잉여현금흐름</td><td><span class="tag-down">-21억 달러</span></td></tr>
+    <tr><td>현금 / 부채</td><td>현금·시장성 증권 824억 달러 / 부채 837억 달러</td></tr>
+    <tr><td>사용자·인력</td><td>일일 이용자 36.4억 명. 직원 6.6만 명 이상(2분기 대비 -12%, 2026년 5월 인력 감축 이후)</td></tr>
+  </table>
+</section>
+
+<section class="card">
+  <h2>가이던스 (지난 분기 대비 변화)</h2>
+  <ul>
+    <li>2026년 4분기 총매출: 730억~760억 달러. 환율은 전년 대비 성장률에 약 1%p 역풍 가정.</li>
+    <li>2026년 연간 총비용: 1,750억~1,790억 달러. 3분기에 인식한 99억 달러 법적 비용을 반영해 상향. (이전 가이던스 수치는 폴더에 없음)</li>
+    <li>2026년 CapEx: 1,350억~1,450억 달러. 이전 1,300억~1,450억 달러에서 하단을 올려 범위를 좁힘.</li>
+    <li>리얼리티 랩스 2026년 손실: 2025년보다 감소한 180억~190억 달러. 2027년에는 약 150억 달러로 줄 것으로 전망.</li>
+    <li>4분기 세율: 15~17%.</li>
+    <li>법적 비용 제외 시 2026년 영업이익은 2025년보다 높을 것으로 계속 예상. 2027년 매출 가이던스는 주지 않았지만 "강한 전체 매출 성장을 2027년 내내 유지"할 것으로 봄.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>주목할 만한 언급</h2>
+  <ul>
+    <li><b>Muse:</b> 출시 약 6주 만에 미국·캐나다 1,000만 명 이상이 설정했고, 설정한 사람의 약 25%가 하루에 한 번 이상 사용. 가장 흔한 용도는 쇼핑(사용자의 25% 초과, 평균 구매액 200달러 초과). 수익 모델은 거래 수수료(기업 부담), 고급 모델·추가 토큰 구독, 기업용 구독 등.</li>
+    <li><b>컴퓨트 효율:</b> Muse는 현재 컴퓨트 집약적이며 서빙 비용이 늘 것이라 인정. 1년 안에 비용 효율을 10배 이상 개선하겠다고 함. 콘텐츠 이해 모델을 자체 Muse 계열로 옮겨 단위 처리 비용을 80% 이상 절감(오프라인 평가 기준).</li>
+    <li><b>모델:</b> Muse Wonder를 첫 프런티어 모델로 출시. 더 큰 모델과 더 작고 효율적인 모델을 준비 중. Meta Enterprise 플랫폼(CJ Desai 총괄)으로 API, Muse Code 등 고마진 추론 수요를 확보하려 함.</li>
+    <li><b>광고 AI:</b> 파트너십 광고 연간 매출 런레이트 150억 달러 초과(+97%). 생성형 광고 도구를 약 1,000만 광고주가 사용. Meta One 구독·체험 1,500만 건 초과.</li>
+    <li><b>리얼리티 랩스:</b> VR은 큰 돌파구가 있을 때만 신제품을 내는 방식으로 속도 조절. 안경 판매는 빠르게 증가.</li>
+    <li><b>자본구조:</b> 의결권 없는 신주를 주식배당으로 1주당 1주씩 배정(사실상 2대1 분할). 2027년 1월 말 거래 시작 예상.</li>
+  </ul>
+</section>
+
+<section class="card" id="qna">
+  <h2>Q&amp;A 세션 — 오간 질문과 답변</h2>
+  <div class="note" style="margin:0 0 10px">총 7명의 애널리스트가 질문(복수 질문 포함 약 13개). 주요 주제: Muse 성장 제약, 엔터프라이즈, 에이전트 커머스, 신주 발행, 2027년 비용·매출, 광고 AI, 소상공인, Muse 단위비용, 수익화 시점</div>
+
+  <div class="qa">
+    <div class="who">브라이언 노왁 (모건스탠리) → 저커버그, 리 <span class="topic">Muse 성장 제약</span></div>
+    <p class="q">Q. Muse 이용자 증가 속도를 제한하는 가장 큰 요인은 무엇인가(기능, 모델 효율, 용량 등)?</p>
+    <p class="a">A. 컴퓨트 집약적이라 아직 전 세계 출시를 하지 못한 것이 가장 큰 제약. 효율을 맞춰야 10억 명 이상을 감당할 수 있고, 이는 내년의 제약 요인이 될 것. 무료 구간 기본은 Muse Spark, 유료는 Muse Wonder이며 더 효율적인 Wonder 버전을 준비 중.</p>
+  </div>
+  <div class="qa">
+    <div class="who">브라이언 노왁 (모건스탠리) → 저커버그, 리 <span class="topic">엔터프라이즈</span></div>
+    <p class="q">Q. Meta Enterprise 플랫폼의 비전과 기업에 제공할 핵심 가치는?</p>
+    <p class="a">A. 단기 주력은 모델 API와 Muse Code, 비즈니스 에이전트이며 모두 빠르게 성장 중. 장기적으로는 Muse 에이전트 네트워크를 구상. 리는 기존 기업용 소프트웨어 업체가 시장을 굳히지 못했고, 모델·인프라·유통·기업 관계가 강점이라고 설명. 구독·사용량 기반 API·메시징 등 다중 수익 모델을 말하며, 고객 수요가 확인되는 만큼 투자를 늘리겠다고 함.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에릭 쉐리던 (골드만삭스) → 저커버그, 리 <span class="topic">에이전트 커머스</span></div>
+    <p class="q">Q. 에이전트가 자사 플랫폼에 접근하는 것을 원치 않는 사업자가 있을 때 생기는 마찰을 어떻게 줄일 것인가?</p>
+    <p class="a">A. 저커버그: 대부분의 기업이 신규 판매·고객 확보 기회로 보고 호의적이며 먼저 연락해 오는 곳도 많다. 모두가 초기 도입자는 아니므로 각자 조건에 맞게 협력. 리: 에이전트가 사람처럼 모든 화면을 돌아다니는 방식에서 인증 API, 승인된 제휴, 에이전트 간 직접 소통 같은 허가 기반 구조로 갈 것. 10월 초 Sierra·Walmart·Stripe·Shopify 등과 개발 중인 오픈 표준 "Personal Agent Protocol"을 공개. 도입은 고르지 않을 것이며 단기에는 완전 자율보다 AI 보조 형태가 많을 것.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에릭 쉐리던 (골드만삭스) → 리 <span class="topic">신주·자본구조</span></div>
+    <p class="q">Q. 신규 주식 종류 발표와 관련해, 투자 재원 조달과 자본구조 최적화를 어떻게 보는가?</p>
+    <p class="a">A. 자본 조달, 직원 보상, 인수 등에 쓸 수 있는 의결권 없는 상장 주식을 만들어 기존 A·B주 주주의 의결권과 창업자 중심 구조를 유지하려는 것. 구체적인 자금조달 계획은 없지만 다양한 재원을 확보할 틀을 미리 마련하는 것이 신중하다고 판단.</p>
+  </div>
+  <div class="qa">
+    <div class="who">더그 앤무스 (J.P.모건) → 리 <span class="topic">에이전트 간 거래</span></div>
+    <p class="q">Q. 허가 기반·에이전트 간 거래로 가면 무엇이 달라지고 무엇이 열리는가?</p>
+    <p class="a">A. 정확한 예측은 어렵고 시간이 걸리며 고르지 않을 것. 다만 Muse가 사업자 에이전트와 매끄럽게 상호작용하면 경험이 좋아지고(예: 전화를 대신 걸 때), 소비자·사업자 에이전트의 선제적 행동이 지금보다 더 많은 거래와 활동을 만들 수 있다고 설명.</p>
+  </div>
+  <div class="qa">
+    <div class="who">더그 앤무스 (J.P.모건) → 리 <span class="topic">2027년 비용·CapEx</span></div>
+    <p class="q">Q. 2027년 비용과 CapEx를 어떻게 봐야 하나(과거에 언급한 컴퓨트 극대화, 영업이익 증가 기조와 연결해서)?</p>
+    <p class="a">A. 2027년 예산과 용량 계획은 아직 초기이며 수익성 있는 투자안을 예산 틀 안에서 최대한 담는 방식으로 검토 중. 구체적 수치는 통상 내년 가이던스를 주는 4분기 콜에서 공유하겠다고 함. (구체 답변 없음)</p>
+  </div>
+  <div class="qa">
+    <div class="who">저스틴 포스트 (뱅크오브아메리카) → 리 <span class="topic">광고 AI 여력</span></div>
+    <p class="q">Q. 새 모델을 광고 시스템에 적용하면 개선 여력이 얼마나 되나?</p>
+    <p class="a">A. 세 가지 축을 제시: ① 기존 머신러닝 개선 로드맵이 탄탄함, ② LLM 기반 추론으로 선호를 더 깊이 이해하는 신규 연구, ③ Advantage+ 중심의 생성형 광고 도구 확장. 2027년 내내 핵심 사업이 성장할 여지가 의미 있다고 봄. (수치 제시는 없음)</p>
+  </div>
+  <div class="qa">
+    <div class="who">저스틴 포스트 (뱅크오브아메리카) → 리 <span class="topic">2027년 매출 성장 구성</span></div>
+    <p class="q">Q. 내년 "강한 매출 성장"은 광고만인가, 신규 AI 매출도 포함하나?</p>
+    <p class="a">A. 핵심 광고·참여 투자에 더해 구독, 거래, 광고, 기업용 상품 같은 신규 AI 사업이 2027년부터 일부 추가 매출을 낼 수 있다고 함. 다만 초기이며 규모는 시간이 지나며 커질 것이라고 선을 그음.</p>
+  </div>
+  <div class="qa">
+    <div class="who">마크 슈믈릭 (번스타인) → 저커버그 <span class="topic">회사 방향</span></div>
+    <p class="q">Q. Connect 이후 회사가 Muse 중심으로 재편되는 것이 맞나? 사업 목표나 책임이 달라졌나?</p>
+    <p class="a">A. 개인 초지능은 1년 이상 전부터 북극성이었고 20년 넘게 해 온 "개인에게 힘을 주는" 일의 연장이라고 답변. MSL 재정비와 모델·에이전트·하드웨어 수직 설계를 장기 베팅으로 설명. 조직 책임이나 목표가 어떻게 바뀌었는지 구체적으로는 답하지 않음.</p>
+  </div>
+  <div class="qa">
+    <div class="who">마크 슈믈릭 (번스타인) → 리 <span class="topic">소상공인 Muse</span></div>
+    <p class="q">Q. 소상공인(SMB) 에이전트 제품을 제공·확장하는 데 필요한 작업은?</p>
+    <p class="a">A. 9월 말 Muse 앱 안의 새 기능·연결 도구로 출시. 인스타그램·페이스북·광고 계정과 Shopify, QuickBooks, Canva 등을 몇 번의 클릭으로 연결. 광고 최적화, DM 정리, 웹사이트 갱신, 인력 배치 등에 쓰이며 사용 사례를 지켜보며 기능을 정할 것. 자칭 소상공인 5억 곳 이상이라는 접점이 강점.</p>
+  </div>
+  <div class="qa">
+    <div class="who">로스 샌들러 (바클레이즈) → 리 <span class="topic">Muse 단위비용</span></div>
+    <p class="q">Q. Muse의 이용자당 비용 구조와 이를 낮출 방법은?</p>
+    <p class="a">A. 구체적인 수치는 공개하지 않음(답을 피함). 유휴·여유 컴퓨트에서 작은 모델 작업 처리, 추론 효율화로 GPU 활용도 향상, 장기적으로는 같은 일을 더 적은 토큰으로 처리하고 AI가 소프트웨어 효율을 개선하는 효과를 기대.</p>
+  </div>
+  <div class="qa">
+    <div class="who">마크 머하니 (에버코어 ISI) → 저커버그 <span class="topic">수익화 시점</span></div>
+    <p class="q">Q. 이용자·참여를 먼저 키우고 나중에 수익화하는 기존 방식이 Muse에도 맞나? 비용이 더 큰데 더 빨라져야 하나?</p>
+    <p class="a">A. 비용과 기회의 규모가 크고 이용의 상당 부분이 상거래이기 때문에 평소보다 이른 수익화에 착수할 것. 컴퓨트 확충을 위해 수익 모델 수학이 맞아야 한다고 강조. 1년 뒤 같은 지능을 훨씬 작은 모델로 낼 수 있겠지만 그때는 사용자가 더 높은 수준을 원할 것이라 효율 개선과 수익 확대를 같이 해야 한다고 함. 처음부터 요금을 받지 않는 이유는 네트워크 효과를 위해서.</p>
+  </div>
+  <div class="qa">
+    <div class="who">마크 머하니 (에버코어 ISI) → 저커버그 <span class="topic">커머스 지표 확인</span></div>
+    <p class="q">Q. 쇼핑 25%, 평균 200달러 이상이라는 수치에 여행 구매가 포함되나?</p>
+    <p class="a">A. 여행도 포함된다. 여행은 별개로 볼 수도 있지만 Muse의 주요 용도 중 하나라고 답함. 장기적으로 창출 가치의 일정 비율을 수수료로 받는 모델을 구상.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>내 질문에 비춰 본 메모</h2>
+  <ul>
+    <li><b>지난 분기에 한 말이 이뤄졌는가:</b> 폴더에 없음 (META 2분기 요약 자료가 폴더에 없어 대조 불가). 콜 내용 중에는 지난 분기에 소개한 Meta Generative Recommender를 3분기에 페이스북 피드에 적용했고 전환이 약 2% 늘었다는 언급이 있음.</li>
+    <li><b>성장률·가이던스가 지난 분기보다 어떻게 달라졌는가:</b> 지난 분기 수치가 폴더에 없어 비교 불가. 이번 콜에서 확인되는 변화는 연간 비용 가이던스 상향(법적 비용 반영), CapEx 범위를 1,300억~1,450억에서 1,350억~1,450억 달러로 좁힘, 리얼리티 랩스 손실 범위 제시(180억~190억 달러). 4분기 매출 가이던스 중간값 745억 달러(계산).</li>
+    <li><b>위험:</b> 청소년 관련 규제·소송 부담(향후 수개월 내 미국 내 여러 재판 예정), 법적 비용으로 인한 이익·세율 변동, Muse의 높은 컴퓨트 비용과 서빙 비용 증가, 잉여현금흐름 마이너스, 에이전트 커머스 도입 속도의 불균등성.</li>
+  </ul>
+  <div class="note">이 요약은 어닝콜 내용을 정리한 것이며 투자 조언이 아니다.</div>
+</section>
+
+<footer>생성 2026-11-25 · 보안 수준 사내 · 숫자는 원문과 대조해서 확인할 것</footer>
+</div>
+</body>
+</html>

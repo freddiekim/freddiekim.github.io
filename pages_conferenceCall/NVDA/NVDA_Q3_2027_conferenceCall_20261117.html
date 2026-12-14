@@ -1,0 +1,280 @@
+<!--
+type: 자료
+status: 초안
+updated: 2026-11-25
+source: https://finance.yahoo.com/quote/NVDA/earnings/NVDA-Q3-2027-earnings_call-739383.html
+security: 사내
+-->
+<!DOCTYPE html>
+<html class="document-reader" lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVDA 2027 회계연도 3분기 어닝콜 요약</title>
+<style>
+:root {
+  --bg: #f4efe6;
+  --card: #fffaf0;
+  --text: #243036;
+  --muted: #6f756e;
+  --accent: #d97941;
+  --green: #7f8f68;
+  --bluegray: #5d7285;
+  --risk: #c95b4a;
+  --line: #ded4c3;
+  --grid: #e7ddcc;
+  --teal: #5f9ea0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 system-ui, "Malgun Gothic", sans-serif; padding: 40px 18px; }
+.wrap { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 28px; margin: 4px 0 6px; letter-spacing: -.4px; }
+h2 { font-size: 18px; margin: 0 0 10px; }
+.kick { font-size: 12px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 22px 0; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin: 4px 0; }
+.card table { width: 100%; border-collapse: collapse; }
+.card th { text-align: left; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 0 10px 8px 0; }
+.card td { border-bottom: 1px solid var(--grid); padding: 8px 10px 8px 0; vertical-align: top; }
+.tag-up { color: var(--green); font-weight: 700; }
+.tag-down { color: var(--risk); font-weight: 700; }
+.note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.qa { border-top: 1px solid var(--grid); padding: 12px 0; }
+.qa:first-of-type { border-top: 0; padding-top: 0; }
+.qa .who { font-size: 12px; font-weight: 700; color: var(--bluegray); }
+.qa .q { margin: 4px 0; font-weight: 700; }
+.qa .a { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--accent); }
+.qa .topic { display: inline-block; font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 22px 0;
+}
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+}
+.tabs .active {
+  color: var(--text);
+  border: 2px solid var(--bluegray);
+  border-radius: 10px;
+  padding: 5px 10px;
+  background: rgba(93,114,133,0.10);
+}
+.mini-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.mini-chart h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.mini-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+.zero {
+  stroke: var(--text);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+.bar-negative { fill: var(--risk); }
+.bar-positive { fill: var(--bluegray); }
+.bar-revenue { fill: var(--accent); }
+.bar-shares { fill: var(--teal); }
+.bar-outline {
+  fill: none;
+  stroke-width: 2.5;
+  stroke: currentColor;
+}
+.bar-label {
+  font-size: 11px;
+  font-weight: 800;
+  fill: var(--text);
+}
+.axis-label {
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--muted);
+}
+@media (max-width: 900px) {
+  .mini-chart-grid { grid-template-columns: 1fr; }
+  .chart-header { align-items: flex-start; flex-direction: column; }
+}
+</style>
+<link rel="stylesheet" href="/css/document-reader.css?v=20261104">
+<script src="/js/document-reader.js?v=20261104" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kick">어닝콜 요약 · 전문 번역이 아닌 요약</div>
+<h1>엔비디아 (NVDA) 2027 회계연도 3분기 어닝콜 요약</h1>
+<div class="meta">콜 일시 2026-11-17 (미국 동부 17:00) · 발언자 Harvey Jones(이사회 의장), Colette Kress(임시 CEO·CFO), Ian Buck(Q&amp;A 동석) · 출처 <a href="https://finance.yahoo.com/quote/NVDA/earnings/NVDA-Q3-2027-earnings_call-739383.html">Yahoo Finance</a></div>
+
+<section class="card">
+  <h2>한눈에 보기</h2>
+  <ul>
+    <li>매출 1,160억 달러로 사상 최대. 전년 대비 2배 넘게, 전 분기 대비 20% 증가했다. 베라 루빈은 첫 양산 출하 분기에 약 200억 달러를 냈다.</li>
+    <li>4분기 매출 가이던스는 1,300억 달러(±3%). 2028 회계연도 매출 성장률 전망을 약 70%에서 약 75%로 올렸다.</li>
+    <li>콜 초반에 젠슨 황의 CEO·이사 사임(11월 12일 발표)과 콜레트 크레스의 임시 CEO 선임이 공지됐다. 사임 경위는 질문을 받지 않겠다고 했다.</li>
+  </ul>
+</section>
+
+<!-- 2분기 매출은 본문에 "전 분기 대비 20% 증가"로만 나와 1,160 / 1.20 으로 계산한 값이다. -->
+<section class="chart-card">
+  <div class="chart-header">
+    <h2 style="margin:0">매출 흐름</h2>
+    <div class="tabs"><span class="active">3분기 (FY2027)</span><span>2분기는 계산값, 4분기는 가이던스</span></div>
+  </div>
+  <div class="mini-chart-grid">
+    <div class="mini-chart">
+      <h3>총매출 (십억 달러)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="총매출 2분기 계산값 약 96.7, 3분기 116, 4분기 가이던스 130">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-positive" x="40" y="58.2" width="50" height="81.8" rx="4"/>
+        <text class="bar-label" x="65" y="52.2" text-anchor="middle">약 96.7</text>
+        <text class="axis-label" x="65" y="158" text-anchor="middle">2분기(계산)</text>
+        <rect class="bar-revenue" x="125" y="41.8" width="50" height="98.2" rx="4"/>
+        <text class="bar-label" x="150" y="35.8" text-anchor="middle">116</text>
+        <text class="axis-label" x="150" y="158" text-anchor="middle">3분기</text>
+        <rect class="bar-shares" x="210" y="30" width="50" height="110" rx="4"/>
+        <text class="bar-label" x="235" y="24" text-anchor="middle">130</text>
+        <text class="axis-label" x="235" y="158" text-anchor="middle">4분기 가이던스</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>이번 분기 실적</h2>
+  <table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>총매출</td><td>1,160억 달러. 전년 대비 2배 넘게(<span class="tag-up">▲</span>), 전 분기 대비 +20%.</td></tr>
+    <tr><td>데이터센터</td><td>1,080억 달러, 전 분기 대비 +21%. 하이퍼스케일 600억 달러(+23% q/q).</td></tr>
+    <tr><td>AI 클라우드·산업·엔터프라이즈(ACIE)</td><td>470억 달러, 전 분기 대비 +18%, 전년 대비 거의 3배.</td></tr>
+    <tr><td>네트워킹</td><td>210억 달러 넘음.</td></tr>
+    <tr><td>엣지 컴퓨팅</td><td>82억 달러, 전 분기 대비 +14%, 전년 대비 +42%.</td></tr>
+    <tr><td>피지컬 AI</td><td>전년 대비 거의 3배. 연간 250억 달러 초과 전망.</td></tr>
+    <tr><td>매출총이익률</td><td>GAAP 74.8%, 비GAAP 74.9%. 가이던스 상회(제품 믹스 개선).</td></tr>
+    <tr><td>영업비용</td><td>GAAP +9%, 비GAAP +7% (전 분기 대비). 컴퓨트·인프라 지출 증가. 전망치를 소폭 밑돎(NRE 비용 시점 영향).</td></tr>
+    <tr><td>비GAAP 유효세율</td><td>17%.</td></tr>
+    <tr><td>주주환원</td><td>사상 최대 280억 달러(자사주 220억, 배당 60억). 올해 누적 잉여현금흐름의 65% 환원. 자사주 한도 1,500억 달러 증액, 잔여 2,270억 달러.</td></tr>
+    <tr><td>중국</td><td>허가받은 호퍼 데이터센터 제품의 중국 매출 24억 달러. 이제 출하하지 않으며 가이던스에도 없음.</td></tr>
+    <tr><td>약정·보증</td><td>구매 약정 3,900억 달러. 데이터센터 임대·클라우드 서비스 약정 1,000억 달러 남짓. 네오클라우드 약정 320억 달러. 보증 총 1,180억 달러(이 중 PORTS-Pike 캠퍼스 토지·전력·건물 신용지원 1,050억 달러).</td></tr>
+  </table>
+</section>
+
+<section class="card">
+  <h2>가이던스 (지난 분기 대비 변화)</h2>
+  <ul>
+    <li>4분기 매출: 1,300억 달러 ±3%. 4분기에는 한 주가 더 있다.</li>
+    <li>2028 회계연도 매출 성장률: 약 75%(지난 분기 약 70%에서 상향). 더 높아진 2027 회계연도 기준 위에서의 성장률.</li>
+    <li>매출총이익률: 4분기 GAAP·비GAAP 71~72%, 지난 분기 전망과 같음. 4분기가 바닥이고 2028 회계연도에 72~73%로 개선 예상.</li>
+    <li>영업비용: 4분기 GAAP 약 110억 달러, 비GAAP 약 107억 달러(추가 한 주와 인사 전환 비용 영향).</li>
+    <li>2027 회계연도 세율: 16~18% 유지(일회성 항목 제외).</li>
+    <li>CPU 매출은 2028 회계연도에 2배 넘게, 엔터프라이즈 매출도 2배 넘게 늘 것으로 전망.</li>
+    <li>수출 통제: 이번 주 미 상무부가 새 통제를 발표했다. 수요가 공급을 크게 웃돌아 실적은 강할 것으로 본다고 했고, 영향은 계속 검토 중이라고 했다.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>주목할 만한 언급</h2>
+  <ul>
+    <li>이사회 의장은 젠슨 황이 개인 행위 문제로 자진 사임했고 이사회가 복귀를 계획하지 않는다고 밝혔다. 영구 CEO 탐색은 Heidrick &amp; Struggles에 맡겼고, 국가안보·수출통제 감독위원회도 신설했다.</li>
+    <li>베라 루빈은 8월에 양산 출하를 시작했고, 하이퍼스케일러가 약 한 달 만에 생산 투입했다(그레이스 블랙웰의 절반 시간). MLPerf에서 GB300 대비 와트당 토큰 10배.</li>
+    <li>클라우드 업계 수주잔고 2.5조 달러(3개월 전 2조 달러). GPU 대여 가격은 상승 중이다(호퍼 재계약 최대 2배, B300 도입 후 60% 넘게 상승).</li>
+    <li>주요 프런티어 랩이 올해 데이터센터 매출의 약 15%를 차지할 전망. 앤트로픽 연환산 매출 810억 달러(10월 말).</li>
+    <li>허깅페이스 인수 최종 계약을 9월에 체결. 베라 CPU는 CoreWeave, Meta, Nscale, OpenAI 등이 채택.</li>
+    <li>공급망: Kinsus, 삼성전기(기판), SPIL(첨단 패키징)과 신규 계약. 지난달 Amkor, IBIDEN, KYEC, Unimicron 계약이 선행됨.</li>
+    <li>투자 규율: 앞으로 투자·약정·보증은 "엄격히 평가"하겠다고 했다.</li>
+    <li>베라 루빈 울트라는 내년, 파인먼은 2028년 출시 예정.</li>
+  </ul>
+</section>
+
+<section class="card" id="qna">
+  <h2>Q&amp;A 세션 — 오간 질문과 답변</h2>
+  <div class="note" style="margin:0 0 10px">총 8개 질문. 주요 주제: 2028 회계연도 성장률 근거, 리더십 전환과 경쟁력, 매출총이익률과 가격, 벤더 금융, 네오클라우드 보증 문구, 2028년 이후 수요, 공급 배분, 자본 배분</div>
+  <div class="qa">
+    <div class="who">Joseph Moore (Morgan Stanley) → Colette Kress <span class="topic">성장률 전망</span></div>
+    <p class="q">Q. 내년 75% 성장으로 올린 확신의 근거는? 수요는 그보다 강하다고 했고 한때 100%도 언급했는데, 지금도 100%가 맞는 시각인가?</p>
+    <p class="a">A. 수요가 계속 늘고 있고 고객에게 댈 수 있는 추가 공급도 확보해 70%에서 75%로 올렸다. 수출 통제는 아직 검토 중이다. 100%라는 숫자에는 직접 답하지 않았고, 수요와 공급 양쪽에서 75%를 달성할 확신이 있다고만 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">Vivek Arya (Bank of America Securities) → Colette Kress, Harvey Jones <span class="topic">리더십 전환</span></div>
+    <p class="q">Q. 리더십 전환 중 투자자에게 전할 메시지는? 해자와 인재 유지, 경쟁 포지션과 재무 전략은 어떻게 되나?</p>
+    <p class="a">A. 크레스: 직원이 최우선이며 헌신하고 있고, 사업은 평소대로 간다. 고객·공급사·파트너가 지지를 표했고 TSMC 경영진도 이번 주 방문했다. 메모리와 첨단 패키징은 확보했다고 했다. 존스 의장: 내부·외부 후보를 모두 보며 서두르지 않고 적임자를 찾겠다. 첨단 실리콘과 국가안보 환경을 헤쳐 나갈 사람이 필요하다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">Timothy Arcuri (UBS) → Colette Kress <span class="topic">매출총이익률·가격</span></div>
+    <p class="q">Q. 72~73% 마진 전망에 비춰 장기 가격 결정력은? 프런티어 모델 업체가 ASIC에 더 기대는데, 경쟁 방어를 위해 감수할 마진 압축 수준이 있나?</p>
+    <p class="a">A. 4분기가 바닥이다(기존 주문을 이행하는 구간). 2028 회계연도 전망은 지난 분기와 변화 없다고 했다. 장기 가격은 시스템의 가치를 보고 앞으로 생각할 문제라고만 하고, 마진 압축 허용 수준에는 직접 답하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">C.J. Muse (Cantor Fitzgerald) → Colette Kress <span class="topic">벤더 금융</span></div>
+    <p class="q">Q. 앞으로의 벤더 금융 의향과, 바뀐다면 ACIE(특히 네오클라우드) 성장에 미칠 영향은?</p>
+    <p class="a">A. 네오클라우드·엔터프라이즈·피지컬 AI 등 고객군이 다양하다고 설명했다. 금융에서 가장 우선 검토할 영역은 토지·전력·건물이다. 투자적격 등급 고객의 선급금을 활용하는 방안도 언급했다. 지난 분기 이후 상황이 많이 바뀌어 지원 대상을 매우 신중히 고르겠다고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">Stacy Rasgon (Bernstein Research) → Colette Kress <span class="topic">네오클라우드 보증 문구</span></div>
+    <p class="q">Q. CFO 해설에 새로 들어간 문장(네오클라우드가 자금을 조달해야 약정이 발효, 일부 약정은 줄거나 사라질 수 있음)은 사업 방식의 변화인가, 원래 그랬던 것을 이제 알린 것인가?</p>
+    <p class="a">A. 새로운 것도 바뀐 것도 아니라고 했다. 건설과 자금 조달, 컴퓨트 설치가 준비돼야 보증이 시작되고, 지연되면 보증이 없어진다. 명확히 하려고 문구를 넣었다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">Ben Reitzes (Melius Research) → Colette Kress <span class="topic">2028년 이후 수요</span></div>
+    <p class="q">Q. 정권 교체와 정책 변화로 2028년에 큰 둔화가 올 것이라는 우려에 대해, 2027년 이후를 확신할 근거나 정부와의 대화 내용이 있나?</p>
+    <p class="a">A. 지난주에도 대형 고객들이 더 많은 공급을 요구했다. 에이전트 수요가 2027년을 넘어 2028년에도 이어질 것으로 본다. 정부와는 계속 소통하겠다고 했고, 정부와의 구체적 대화 내용은 말하지 않았다. 데이터센터 지역 사회 수용성도 짚었다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">Joshua Buchalter (TD Cowen) → Colette Kress <span class="topic">공급 배분</span></div>
+    <p class="q">Q. 하이퍼스케일러·AI 랩·네오클라우드 간 공급 배분 방식이 바뀌나? 프런티어 랩 비중(약 15%)은 장기적으로 얼마까지 커질 수 있나?</p>
+    <p class="a">A. 배분 기준은 토지·전력·건물이 준비됐는지, 자본이 준비됐는지, 투자적격 등급이 아닌 고객은 오프테이크(수요처)가 확실한지다. PO가 있고 자금이 갖춰지면 배분한다. 가격은 모두 동일하다. 프런티어 랩 비중의 장기 규모에는 숫자로 답하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">Jim Schneider (Goldman Sachs) → Colette Kress <span class="topic">자본 배분</span></div>
+    <p class="q">Q. 고객 금융의 허들 기준이 바뀌나? 자사주 매입과 고객·파트너 금융의 우선순위와 시기는?</p>
+    <p class="a">A. 주주환원이 최우선이며 증액한 1,500억 달러를 2028 회계연도 안에 소진하길 바란다. 다음 우선순위는 공급사 지원(선급금 등)이다. 일부 약정 투자와 소수의 강한 고객에 대한 금융·보증도 있을 수 있으나 깊이 검토한다. 허들 기준 자체의 수치 변화는 답하지 않았다.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>내 질문에 비춰 본 메모</h2>
+  <ul>
+    <li><b>지난 분기에 한 말이 이뤄졌는가:</b> 지난 분기 어닝콜 요약이 폴더에 없음. 이번 콜 안에서 확인되는 것: 지난 분기에 낸 2028 회계연도 매출총이익률 전망은 "변화 없음"이라고 했고, 2028 회계연도 성장률은 약 70%에서 75%로 올렸다. 지난 분기 보증 구조(PORTS-Pike)는 이번 콜에도 이어진다.</li>
+    <li><b>성장률·가이던스가 지난 분기보다 어떻게 달라졌는가:</b> 3분기 매출 전 분기 대비 +20%(본문 언급). 4분기 가이던스 1,300억 달러는 3분기 1,160억 달러 대비 약 +12%(계산). 2028 회계연도 성장률 전망은 약 70%에서 약 75%로 상향. 마진 전망은 71~72%로 동일.</li>
+    <li><b>위험:</b> 경영진 공백(임시 CEO, 영구 CEO 탐색 중). 사임 경위는 답변하지 않았고 조사가 진행 중이라고만 했다. 새 수출 통제와 중국 허가 호퍼 출하 중단. 네오클라우드·고객 보증과 약정 규모(보증 1,180억 달러, 구매 약정 3,900억 달러). 4분기가 마진 바닥이라는 점, 수요가 공급을 웃도는 상황이라 공급 제약이 성장의 한계.</li>
+  </ul>
+  <div class="note">이 요약은 어닝콜 내용을 정리한 것이며 투자 조언이 아니다.</div>
+</section>
+
+<footer>생성 2026-11-25 · 보안 수준 사내 · 숫자는 원문과 대조해서 확인할 것 · 전사 전체(Q&amp;A 끝까지) 읽음</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!--
+type: 자료
+status: 확정
+updated: 2026-11-25
+source: https://finance.yahoo.com/quote/GOOG/earnings/GOOG-Q3-2026-earnings_call-712854.html (Yahoo Finance, Quartr 제공 전사)
+security: 사내
+-->
+<!DOCTYPE html>
+<html class="document-reader" lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GOOG 2026 3분기 어닝콜 요약</title>
+<style>
+:root {
+  --bg: #f4efe6;
+  --card: #fffaf0;
+  --text: #243036;
+  --muted: #6f756e;
+  --accent: #d97941;
+  --green: #7f8f68;
+  --bluegray: #5d7285;
+  --risk: #c95b4a;
+  --line: #ded4c3;
+  --grid: #e7ddcc;
+  --teal: #5f9ea0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 system-ui, "Malgun Gothic", sans-serif; padding: 40px 18px; }
+.wrap { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 28px; margin: 4px 0 6px; letter-spacing: -.4px; }
+h2 { font-size: 18px; margin: 0 0 10px; }
+.kick { font-size: 12px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 22px 0; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin: 4px 0; }
+.card table { width: 100%; border-collapse: collapse; }
+.card th { text-align: left; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 0 10px 8px 0; }
+.card td { border-bottom: 1px solid var(--grid); padding: 8px 10px 8px 0; vertical-align: top; }
+.tag-up { color: var(--green); font-weight: 700; }
+.tag-down { color: var(--risk); font-weight: 700; }
+.note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.qa { border-top: 1px solid var(--grid); padding: 12px 0; }
+.qa:first-of-type { border-top: 0; padding-top: 0; }
+.qa .who { font-size: 12px; font-weight: 700; color: var(--bluegray); }
+.qa .q { margin: 4px 0; font-weight: 700; }
+.qa .a { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--accent); }
+.qa .topic { display: inline-block; font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 22px 0;
+}
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+}
+.tabs .active {
+  color: var(--text);
+  border: 2px solid var(--bluegray);
+  border-radius: 10px;
+  padding: 5px 10px;
+  background: rgba(93,114,133,0.10);
+}
+.mini-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.mini-chart h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.mini-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+.zero {
+  stroke: var(--text);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+.bar-negative { fill: var(--risk); }
+.bar-positive { fill: var(--bluegray); }
+.bar-revenue { fill: var(--accent); }
+.bar-shares { fill: var(--teal); }
+.bar-outline {
+  fill: none;
+  stroke-width: 2.5;
+  stroke: currentColor;
+}
+.bar-label {
+  font-size: 11px;
+  font-weight: 800;
+  fill: var(--text);
+}
+.axis-label {
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--muted);
+}
+@media (max-width: 900px) {
+  .mini-chart-grid { grid-template-columns: 1fr; }
+  .chart-header { align-items: flex-start; flex-direction: column; }
+}
+</style>
+<link rel="stylesheet" href="/css/document-reader.css?v=20261104">
+<script src="/js/document-reader.js?v=20261104" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kick">어닝콜 요약 · 전문 번역이 아닌 요약</div>
+<h1>알파벳 (GOOG) 2026 3분기 어닝콜 요약</h1>
+<div class="meta">콜 일시 2026-10-28 16:30(미 동부) · 발언자 순다르 피차이(CEO), 필립 쉰들러(SVP·최고사업책임자), 토머스 쿠리안(클라우드 CEO), 아낫 아슈케나지(CFO) · 출처 <a href="https://finance.yahoo.com/quote/GOOG/earnings/GOOG-Q3-2026-earnings_call-712854.html">Yahoo Finance</a></div>
+
+<section class="card">
+  <h2>한눈에 보기</h2>
+  <ul>
+    <li>매출 1,276억 달러(+25%), 영업이익 406억 달러(+30%), 영업이익률 31.8%. 구글 클라우드 매출이 +103%(307억 달러)로 기록적 성장.</li>
+    <li>검색 매출은 +12%로 둔화(FX, APAC 리테일, 미디어 기저 등이 이유라고 설명). 그래도 쿼리 증가율은 5년 내 최고라고 강조.</li>
+    <li>설비투자 514억 달러, 잉여현금흐름은 -91억 달러(TPU 시스템 재고 구축과 52억 달러 EC 벌금 지급 영향). 2026 CapEx 가이던스 1,950~2,050억 달러는 유지, 2027은 "크게 증가"한다고 예고.</li>
+  </ul>
+</section>
+
+<section class="chart-card">
+  <h2 style="margin:0 0 12px">2026 3분기 사업 부문별 숫자</h2>
+  <div class="mini-chart-grid">
+    <div class="mini-chart">
+      <h3>부문별 매출 (십억 달러)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="부문별 매출">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-revenue" x="18" y="30" width="40" height="110" rx="4"/>
+        <text class="bar-label" x="38" y="24" text-anchor="middle">63.3</text>
+        <text class="axis-label" x="38" y="158" text-anchor="middle">검색</text>
+        <rect class="bar-revenue" x="74" y="86.65" width="40" height="53.35" rx="4"/>
+        <text class="bar-label" x="94" y="80.65" text-anchor="middle">30.7</text>
+        <text class="axis-label" x="94" y="158" text-anchor="middle">클라우드</text>
+        <rect class="bar-revenue" x="130" y="115.15" width="40" height="24.85" rx="4"/>
+        <text class="bar-label" x="150" y="109.15" text-anchor="middle">14.3</text>
+        <text class="axis-label" x="150" y="158" text-anchor="middle">구독·기기</text>
+        <rect class="bar-revenue" x="186" y="120.54" width="40" height="19.46" rx="4"/>
+        <text class="bar-label" x="206" y="114.54" text-anchor="middle">11.2</text>
+        <text class="axis-label" x="206" y="158" text-anchor="middle">유튜브</text>
+        <rect class="bar-revenue" x="242" y="126.97" width="40" height="13.03" rx="4"/>
+        <text class="bar-label" x="262" y="120.97" text-anchor="middle">7.5</text>
+        <text class="axis-label" x="262" y="158" text-anchor="middle">네트워크</text>
+      </svg>
+    </div>
+    <div class="mini-chart">
+      <h3>전년 대비 매출 성장률 (%)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="전년 대비 매출 성장률">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-positive" x="17.3" y="113.3" width="32" height="26.7" rx="4"/>
+        <text class="bar-label" x="33.3" y="107.3" text-anchor="middle">25</text>
+        <text class="axis-label" x="33.3" y="158" text-anchor="middle">전체</text>
+        <rect class="bar-positive" x="64" y="127.18" width="32" height="12.82" rx="4"/>
+        <text class="bar-label" x="80" y="121.18" text-anchor="middle">12</text>
+        <text class="axis-label" x="80" y="158" text-anchor="middle">검색</text>
+        <rect class="bar-positive" x="110.7" y="130.39" width="32" height="9.61" rx="4"/>
+        <text class="bar-label" x="126.7" y="124.39" text-anchor="middle">9</text>
+        <text class="axis-label" x="126.7" y="158" text-anchor="middle">유튜브</text>
+        <rect class="bar-positive" x="157.3" y="138.93" width="32" height="1.07" rx="2"/>
+        <text class="bar-label" x="173.3" y="132.93" text-anchor="middle">1</text>
+        <text class="axis-label" x="173.3" y="158" text-anchor="middle">네트워크</text>
+        <rect class="bar-positive" x="204" y="128.25" width="32" height="11.75" rx="4"/>
+        <text class="bar-label" x="220" y="122.25" text-anchor="middle">11</text>
+        <text class="axis-label" x="220" y="158" text-anchor="middle">구독·기기</text>
+        <rect class="bar-revenue" x="250.7" y="30" width="32" height="110" rx="4"/>
+        <text class="bar-label" x="266.7" y="24" text-anchor="middle">103</text>
+        <text class="axis-label" x="266.7" y="158" text-anchor="middle">클라우드</text>
+      </svg>
+    </div>
+    <div class="mini-chart">
+      <h3>영업이익률 (%)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="영업이익률">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-shares" x="26.7" y="30" width="60" height="110" rx="4"/>
+        <text class="bar-label" x="56.7" y="24" text-anchor="middle">40.7</text>
+        <text class="axis-label" x="56.7" y="158" text-anchor="middle">구글 서비스</text>
+        <rect class="bar-shares" x="120" y="42.16" width="60" height="97.84" rx="4"/>
+        <text class="bar-label" x="150" y="36.16" text-anchor="middle">36.2</text>
+        <text class="axis-label" x="150" y="158" text-anchor="middle">클라우드</text>
+        <rect class="bar-shares" x="213.3" y="54.05" width="60" height="85.95" rx="4"/>
+        <text class="bar-label" x="243.3" y="48.05" text-anchor="middle">31.8</text>
+        <text class="axis-label" x="243.3" y="158" text-anchor="middle">알파벳 전체</text>
+      </svg>
+    </div>
+  </div>
+  <div class="note">막대 높이는 각 차트 안의 최댓값을 기준으로 직접 계산했다. 숫자는 모두 CFO 발언에 나온 값이다.</div>
+</section>
+
+<section class="card">
+  <h2>이번 분기 실적</h2>
+  <table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>연결 매출</td><td>1,276억 달러, 전년 대비 <span class="tag-up">+25%</span>(환율 중립도 +25%). 13분기 연속 두 자릿수 성장</td></tr>
+    <tr><td>매출원가</td><td>514억 달러(+24%). TAC 164억 달러(+10%), 기타 매출원가 351억 달러(+32%; TPU 시스템 판매 관련 하드웨어 비용, 감가상각 등)</td></tr>
+    <tr><td>영업비용</td><td>356억 달러(+20%). R&amp;D +36%, 영업·마케팅 +22%, 일반관리 <span class="tag-down">-17%</span>(작년 법무 비용 기저)</td></tr>
+    <tr><td>영업이익</td><td>406억 달러(+30%), 영업이익률 31.8%</td></tr>
+    <tr><td>기타 손익(OI&amp;E)</td><td><span class="tag-down">-82억 달러</span>. 스페이스X 투자의 미실현 손실이 주 원인이며, 이 때문에 순이익과 EPS는 감소</td></tr>
+    <tr><td>현금흐름</td><td>영업현금흐름 423억 달러(최근 12개월 1,796억 달러). CapEx 514억 달러. 잉여현금흐름 <span class="tag-down">-91억 달러</span>(최근 12개월 +197억 달러)</td></tr>
+    <tr><td>재무상태</td><td>현금·시장성 증권 2,651억 달러(시장성 주식 904억 달러 포함), 장기부채 1,251억 달러. 분기 배당 주당 $0.22</td></tr>
+    <tr><td>구글 서비스</td><td>매출 963억 달러(+11%), 영업이익 392억 달러(+17%), 이익률 40.7%. 검색 등 광고 633억 달러(+12%), 유튜브 광고 112억 달러(+9%), 네트워크 75억 달러(+1%), 구독·플랫폼·기기 143억 달러(+11%)</td></tr>
+    <tr><td>구글 클라우드</td><td>매출 307억 달러(<span class="tag-up">+103%</span>), 영업이익 111억 달러(3배 이상), 이익률 36.2%(작년 3분기 23.7%). 백로그 5,610억 달러, 약 55% 이상이 향후 24개월 내 매출로 인식될 것</td></tr>
+    <tr><td>기타 베팅 / 전사 활동</td><td>기타 베팅 매출 3.72억 달러, 영업손실 20억 달러. 알파벳 전사 활동 영업손실 77억 달러(공유 AI R&amp;D)</td></tr>
+    <tr><td>약정 규모</td><td>시작 전 리스 등 구매 약정 9,240억 달러, 기타 의무 1,520억 달러(최대 계약 금액이며 가변 가격·물량 유연성이 있어 실제 지출은 더 낮을 수 있다고 함)</td></tr>
+  </table>
+</section>
+
+<section class="card">
+  <h2>가이던스 (지난 분기 대비 변화)</h2>
+  <ul>
+    <li>2026년 CapEx 1,950억~2,050억 달러: <b>변동 없음(유지)</b>. 2027년은 "크게 증가"하며 4분기 콜에서 상세 제시 예정.</li>
+    <li>환율: 현재 환율 기준 4분기에 3분기보다 "약간 더 큰" 역풍이 예상되며 주로 검색·유튜브 광고에 영향.</li>
+    <li>검색: 작년 3분기에 시작된 검색 성능 가속의 기저가 계속되어 4분기 성장률에 부담(3분기에 약 3%p 부담, 4분기도 "몇 %p" 지속 예상).</li>
+    <li>클라우드: 4분기에도 TPU 시스템 판매 확대, 2027년에 "의미 있는 매출 증가". 3분기 말부터 외부 컴퓨팅 용량을 쓰기 시작했고 4분기에 늘려 단기 마진 역풍 예상.</li>
+    <li>비용: 기술 인프라 투자 확대로 감가상각과 데이터센터 운영비(에너지 등) 부담 지속.</li>
+    <li>지난 분기 가이던스 원문과의 정밀 대조: 폴더에 없음. 위 내용은 이번 콜에서 "지난 분기 대비"로 언급된 것만 정리.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>주목할 만한 언급</h2>
+  <ul>
+    <li><b>AI 모델:</b> 제미나이 4 시리즈의 Argon(2주 전 출시)과 이날 발표한 Carbon. Carbon은 Artificial Analysis 지수 1위(59), 신뢰할 수 있는 사이버 방어자에게 먼저 공개. 1P 모델 API는 분당 약 320억 토큰(전분기 대비 +40%, 1년 전의 4배 이상). 제미나이 앱 사용자 10억 명.</li>
+    <li><b>검색:</b> 쿼리 증가율이 최근 5년 중 최고. AI Mode 쿼리는 일반 검색보다 평균 3배 길고, 월 시각 검색 500억 건 돌파. AI Overviews·AI Mode 광고를 해외로 확대하고 미국에서는 멀티턴 광고 도입.</li>
+    <li><b>클라우드·TPU:</b> 연매출 10억 달러 이상 제품군 18개. TPU 8t/8i는 이전 세대 대비 훈련 2.7배, 추론 가격 대비 성능 80% 개선. TPU 고객 약 100곳, 오라클·Crux AI 등과 TPU 시스템 공급 제휴.</li>
+    <li><b>유튜브:</b> 프리미엄·뮤직 구독자 1억 5천만 명 초과(체험 포함). 거실(TV) 비중이 유튜브 광고 매출의 1/3 이상. 아마존이 유튜브 쇼핑에 합류.</li>
+    <li><b>웨이모:</b> 누적 완전 자율주행 3억 마일 이상, 미국 15개 대도시 운영. 캐나다·독일·싱가포르·스페인 확장 계획.</li>
+    <li><b>자본 배분 관점:</b> CFO는 투자 주기 내내 ROIC가 자본비용을 "의미 있게" 웃돌 것이라고 했지만, 인프라 투자와 TPU 재고가 잉여현금흐름에 부담이 된다고 인정.</li>
+  </ul>
+</section>
+
+<section class="card" id="qna">
+  <h2>Q&amp;A 세션 — 오간 질문과 답변</h2>
+  <div class="note" style="margin:0 0 10px">총 7명의 애널리스트가 14개 질문을 했다(전사 끝까지 확인). 주요 주제: 생산성·AI 모델 효과, 검색 성장 둔화 이유, 에이전트형 서비스, 컴퓨팅 배분, TPU 시스템 판매 재무, 클라우드 성장 구성, 경쟁사와의 협력, 신뢰·안전.</div>
+
+  <div class="qa">
+    <div class="who">더그 앤무스 (JP모건) → 순다르 피차이 <span class="topic">AI 생산성</span></div>
+    <p class="q">Q. 피차이가 팟캐스트에서 2027년을 구글 생산성의 "황금기"가 될 수 있다고 했는데, 그 기회를 더 설명해 달라.</p>
+    <p class="a">A. 내부에서 제미나이 3.8 Flash부터 변곡이 시작됐고, Argon을 내부 배치한 뒤 소프트웨어 엔지니어링 생산성이 크게 올랐다고 답했다(체크인되는 고품질 코드 증가, 롤백 감소). 이제 Carbon을 내부에 배포 중이며 팟캐스트 때보다 더 기대한다고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">더그 앤무스 (JP모건) → 필립 쉰들러 <span class="topic">검색 성장 둔화</span></div>
+    <p class="q">Q. 쿼리 성장은 5년 만에 최고인데 검색 매출 성장은 둔화됐다. AI Overviews·AI Mode에 광고를 덜 보여주기 때문인가?</p>
+    <p class="a">A. 환율이 2분기 대비 둔화의 단일 최대 요인이라고 답했다. 그 밖에 EU의 소액 면세 폐지로 APAC 리테일 광고주가 영향을 받았고, 미디어·엔터는 월드컵으로 강했던 2분기 이후 정상화됐으며, AI Mode 쿼리 증가분의 낮은 수익화도 영향을 줬다고 인정했다. 궤적은 좋다며 AI Overviews·AI Mode 광고를 확대 중이라고 덧붙였다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">브라이언 노왁 (모건스탠리) → 순다르 피차이 <span class="topic">에이전트 출시</span></div>
+    <p class="q">Q. 에이전트형 제품을 전체 사용자에게 내놓으려면 기술적으로 넘어야 할 장애물(모델 효율, 용량 등)은 무엇인가?</p>
+    <p class="a">A. 규모에 맞는 Carbon 증류 모델(컴퓨팅·지연·품질), 견고한 하네스, 안전한 런타임(GCP의 24시간 보안 런타임), 스킬·커넥터 생태계가 기반이라고 답했다. 보안·거버넌스 기준이 높은 기업용 제미나이 에이전트를 먼저 내놨고, 올해 후반 제미나이 앱의 10억 사용자에게 소비자용을 낸다고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">브라이언 노왁 (모건스탠리) → 아낫 아슈케나지 <span class="topic">검색 기저 효과</span></div>
+    <p class="q">Q. 검색 성장에 영향을 준다고 한 비교 기저 요인을 4분기·1분기에 어떻게 봐야 하나?</p>
+    <p class="a">A. 환율 역풍이 4분기에도 이어질 것이고, 2025년 하반기에 있었던 검색 성장 가속을 이번 분기부터 넘기고 있어 3분기에 약 3%p가 빠졌으며 4분기에도 "몇 %p" 부담이 이어질 것이라고 답했다. 1분기에 대한 구체 수치는 주지 않았다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">에릭 셰리든 (골드만삭스) → 순다르 피차이 <span class="topic">컴퓨팅 배분</span></div>
+    <p class="q">Q. 컴퓨팅 용량 제약 속에서 늘어나는 컴퓨팅을 어디에 우선 쓰는가?</p>
+    <p class="a">A. 단기 배분이 아니라 사업별 장기 계획과 엄격한 ROIC 틀로 정한다고 답했다. 소비자, 클라우드, 기타 사업 모두 기회가 크고 AI 모델이 모든 것의 기반이라 풀스택 접근의 효율이 크다고 했다. 구체적인 우선순위나 비율은 말하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에릭 셰리든 (골드만삭스) → 토머스 쿠리안 <span class="topic">클라우드 vs 외부 TPU</span></div>
+    <p class="q">Q. 구글 클라우드 고객용 컴퓨팅과 외부 TPU 판매 사이의 시각은 어떻게 변하고 있나?</p>
+    <p class="a">A. 디지털 네이티브, AI 연구소, 전통 기업, 금융 등 고객 구성을 분산해 관리하며, TPU 고객 100곳 이상이 클라우드에서 시작한다고 했다. 전략은 실리콘(8t/8i), 소프트웨어(TorchTPU로 이식성), 유통 확대(고객 데이터센터·오라클·블랙스톤과 Crux AI 합작)의 3가지이며 수요가 강하다고 답했다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">로스 샌들러 (바클레이즈) → 아낫 아슈케나지 <span class="topic">TPU 시스템 재무</span></div>
+    <p class="q">Q. TPU 풀 시스템 1GW 비용이 약 350억 달러라면 그중 얼마가 매출로 인식되고 마진은 클라우드 부문 대비 어떤가?</p>
+    <p class="a">A. 제품 단위 재무는 공개하지 않는다며 수치를 피했다. TPU 시스템은 칩이 아니라 하드웨어·네트워킹·소프트웨어를 묶은 시스템이라는 점을 강조했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">로스 샌들러 (바클레이즈) → 아낫 아슈케나지 <span class="topic">CapEx 강도</span></div>
+    <p class="q">Q. 앤트로픽 같은 AI 연구소가 자체 인프라를 늘리면 알파벳의 CapEx 강도는 어떻게 되나?</p>
+    <p class="a">A. 두 질문을 묶어, 계약 체결 후 백로그에 먼저 반영되고 재고를 쌓는 단계에서 현금이 먼저 나가며, 인도·청구 시점에 현금이 들어오는 "전통적 CapEx와 다른 현금흐름 주기"라고 설명했다. 일부 시스템 판매는 이미 매출로 잡혔고 2027년까지 더 늘어날 것이라고 했다. CapEx 강도가 줄어드는지에 대한 직접 답은 없었다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">저스틴 포스트 (뱅크오브아메리카) → 필립 쉰들러, 순다르 피차이 <span class="topic">에이전트 전환과 검색</span></div>
+    <p class="q">Q. 유니버설 카트 등 에이전트형 쇼핑이 늘면 검색에 역풍인가, 장기적으로 수익화에 유리한가?</p>
+    <p class="a">A. 쉰들러는 에이전트 경험이 "추가적"이라고 했다. 번거로운 부분은 자동화하되 탐색·선택 경험은 살리도록 설계하며, 에이전트 맥락의 광고 모델에 자신이 있다고 했다. 피차이는 AI 채팅이 검색 사용을 넓혔듯 에이전트도 확장 기회라고 덧붙였다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">저스틴 포스트 (뱅크오브아메리카) → 토머스 쿠리안 <span class="topic">TPU 마진</span></div>
+    <p class="q">Q. 마진을 못 밝히더라도, TPU 시스템 판매가 좋은 사업이라고 보는 이유는?</p>
+    <p class="a">A. 제품별 마진은 공개하지 않는다고 했다. 대신 경쟁 대비 가격 대비 성능, 가속 컴퓨팅의 희소성, 규모 확대에 따른 마진 개선 의지를 들었다. 재고는 계약이 체결된 건에 한해 구매하며, 제3자·고객 데이터센터 설치로 시장을 넓히고 자체 시설 선건설 부담도 줄인다고 답했다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">마크 슐머스 (얼라이언스번스타인) → 순다르 피차이 <span class="topic">초기 에이전트 사용 관찰</span></div>
+    <p class="q">Q. 초기 에이전트형 사용 사례에서 놀랐거나 생각이 바뀐 점이 있나?</p>
+    <p class="a">A. 제미나이 앱에 작업 탭을 추가했고 사용자가 에이전트형 질의를 입력하는 것이 관찰된다고 했다. 사용자의 기대치가 높고, 장기 작업을 만족스럽게 끝내야 재사용으로 이어지며 70% 수준에서는 안 되는 것처럼 보이다가 임계점을 넘으면 급격히 올라간다고 답했다. TPU의 규모의 경제가 경제성을 높인다는 점도 덧붙였다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">마크 슐머스 (얼라이언스번스타인) → 토머스 쿠리안 <span class="topic">클라우드 성장 구성</span></div>
+    <p class="q">Q. TPU 시스템 판매를 뺀 클라우드 성장률은? 용량 제약이 얼마나 영향을 줬고, 4분기에 외부 용량이 들어오면 가속되는가?</p>
+    <p class="a">A. TPU 제외 성장률 수치는 주지 않고 "다시 매우 강했다"고만 답했다. 제미나이 자체 매출, 에이전트 구축에 따른 컴퓨팅·스토리지·DB 구매, 사이버보안 성장, 신규 고객 유입을 성장 요인으로 꼽았다. 용량이 더 있으면 더 많은 수요를 받을 수 있다고 인정했으나 4분기 가속 여부에는 직접 답하지 않았다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">마이클 나단슨 (모펫나단슨) → 순다르 피차이 <span class="topic">경쟁사와의 협력</span></div>
+    <p class="q">Q. 모델·클라우드에서 경쟁자일 수 있는 회사에 TPU를 공급하는 철학이 왜 위험이 아니라 기회인가?</p>
+    <p class="a">A. 제품과 플랫폼을 구분하며, 플랫폼은 모두에게 잘 작동하도록 만든다고 했다. 브라우저, 운영체제, 클라우드의 역사와 애플과의 모델 협력을 예로 들었고, TPU 시스템도 시장 경쟁 속에서 가장 까다로운 워크로드로 검증받으면 프런티어를 유지하게 되어 장기적으로 기회가 넓어진다고 답했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">마이클 나단슨 (모펫나단슨) → 순다르 피차이 <span class="topic">신뢰·안전</span></div>
+    <p class="q">Q. 에이전트형 소비자 서비스에서 안전과 신뢰는 소비자에게 중요한 변수인가, 어떻게 지키나?</p>
+    <p class="a">A. 사용자들이 안전과 신뢰를 매우 중요하게 본다고 확인했다. 수십 년간 쌓은 신뢰, 모델·에이전트 전 과정의 광범위한 테스트, 대규모 배포 시 실시간 모니터링이 큰 차별점이 될 것이라 답했다. 구체적인 프라이버시 정책이나 수치는 언급하지 않았다.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>내 질문에 비춰 본 메모</h2>
+  <ul>
+    <li><b>지난 분기에 한 말이 이뤄졌는가:</b> 폴더에 없음(알파벳 2026 2분기 콜 자료가 이 폴더에 없다). 이번 콜 안에서 확인되는 것은 "지난 분기에 말한 제3자 용량이 3분기 말에 가동 시작", "TPU 시스템 매출 확대"(3분기에 일부 매출 인식, 4분기·2027 확대 예고), "FX가 순차적으로 더 큰 영향"이라는 대목뿐이다.</li>
+    <li><b>성장률·가이던스가 지난 분기보다 어떻게 달라졌는가:</b> 지난 분기 수치는 폴더에 없어 직접 비교 불가. 이번 콜에서 말한 변화는 검색 성장 둔화(2분기 대비, 경영진 설명), 4분기 FX 역풍 확대 예상, 2026 CapEx 가이던스 유지, 2027 CapEx "크게 증가" 예고. 클라우드 영업이익률은 작년 3분기 23.7%에서 36.2%로 상승(+12.5%p, 계산).</li>
+    <li><b>위험:</b> 잉여현금흐름 적자(-91억 달러)와 TPU 재고·약정 부담, 약정 9,240억 달러 규모, 용량 제약과 4분기 클라우드 마진 역풍(제3자 용량 사용), 검색 성장 둔화와 AI Mode의 낮은 수익화, 스페이스X 평가손실로 인한 순이익 변동, 일회성 EC 벌금 지급.</li>
+  </ul>
+  <div class="note">이 요약은 어닝콜 내용을 정리한 것이며 투자 조언이 아니다.</div>
+</section>
+
+<footer>생성 2026-11-25 · 보안 수준 사내 · 숫자는 원문과 대조해서 확인할 것</footer>
+</div>
+</body>
+</html>

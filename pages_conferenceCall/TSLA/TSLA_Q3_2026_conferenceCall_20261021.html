@@ -1,0 +1,365 @@
+<!--
+type: 자료
+status: 확정
+updated: 2026-11-25
+source: Yahoo Finance TSLA 2026 3분기 어닝콜 전사 (Quartr 제공)
+security: 사내
+-->
+<!DOCTYPE html>
+<html class="document-reader" lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TSLA 2026 3분기 어닝콜 요약</title>
+<style>
+:root {
+  --bg: #f4efe6;
+  --card: #fffaf0;
+  --text: #243036;
+  --muted: #6f756e;
+  --accent: #d97941;
+  --green: #7f8f68;
+  --bluegray: #5d7285;
+  --risk: #c95b4a;
+  --line: #ded4c3;
+  --grid: #e7ddcc;
+  --teal: #5f9ea0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 system-ui, "Malgun Gothic", sans-serif; padding: 40px 18px; }
+.wrap { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 28px; margin: 4px 0 6px; letter-spacing: -.4px; }
+h2 { font-size: 18px; margin: 0 0 10px; }
+.kick { font-size: 12px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 22px 0; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin: 4px 0; }
+.card table { width: 100%; border-collapse: collapse; }
+.card th { text-align: left; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 0 10px 8px 0; }
+.card td { border-bottom: 1px solid var(--grid); padding: 8px 10px 8px 0; vertical-align: top; }
+.tag-up { color: var(--green); font-weight: 700; }
+.tag-down { color: var(--risk); font-weight: 700; }
+.note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.qa { border-top: 1px solid var(--grid); padding: 12px 0; }
+.qa:first-of-type { border-top: 0; padding-top: 0; }
+.qa .who { font-size: 12px; font-weight: 700; color: var(--bluegray); }
+.qa .q { margin: 4px 0; font-weight: 700; }
+.qa .a { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--accent); }
+.qa .topic { display: inline-block; font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 22px 0;
+}
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+}
+.tabs .active {
+  color: var(--text);
+  border: 2px solid var(--bluegray);
+  border-radius: 10px;
+  padding: 5px 10px;
+  background: rgba(93,114,133,0.10);
+}
+.mini-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.mini-chart h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.mini-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+.zero {
+  stroke: var(--text);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+.bar-negative { fill: var(--risk); }
+.bar-positive { fill: var(--bluegray); }
+.bar-revenue { fill: var(--accent); }
+.bar-shares { fill: var(--teal); }
+.bar-outline {
+  fill: none;
+  stroke-width: 2.5;
+  stroke: currentColor;
+}
+.bar-label {
+  font-size: 11px;
+  font-weight: 800;
+  fill: var(--text);
+}
+.axis-label {
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--muted);
+}
+@media (max-width: 900px) {
+  .mini-chart-grid { grid-template-columns: 1fr; }
+  .chart-header { align-items: flex-start; flex-direction: column; }
+}
+</style>
+<link rel="stylesheet" href="/css/document-reader.css?v=20261104">
+<script src="/js/document-reader.js?v=20261104" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kick">어닝콜 요약 · 전문 번역이 아닌 요약</div>
+<h1>테슬라 (TSLA) 2026 3분기 어닝콜 요약</h1>
+<div class="meta">콜 일시 2026-10-21 (미 동부 17:30) · 발언자 일런 머스크(CEO), 바이브하브 태니자(CFO), 아쇼크 엘루스와미(AI 부사장), 라스 모래비(차량 엔지니어링 부사장), 트래비스 액셀로드(IR) · 출처 <a href="https://finance.yahoo.com/quote/TSLA/earnings/TSLA-Q3-2026-earnings_call-712902.html">Yahoo Finance</a></div>
+
+<section class="card">
+  <h2>한눈에 보기</h2>
+  <ul>
+    <li>수요가 생산을 크게 앞선다. 차량 인도량이 2분기 연속 48만 대를 넘었고, 분기 말 수주 잔고는 4년 만에 최고다.</li>
+    <li>마진이 전 부문에서 올랐다. 자동차(크레딧 제외) 16.3%→18.1%, 에너지 20.4%→33.1%, 서비스·기타 14.1%→15.9%(역대 최고).</li>
+    <li>투자 사이클이 크다. 올해 CapEx 가이던스는 약 200억 달러로 수정했고, 최대 300억 달러 차입 한도를 확보했다(올해는 인출 계획 없음).</li>
+    <li>로보택시·옵티머스·테라팹 일정이 구체화됐다. 다만 옵티머스는 고객 인도까지 약 1년이 더 걸린다고 기대치를 낮췄다.</li>
+  </ul>
+</section>
+
+<section class="chart-card">
+  <div class="chart-header">
+    <h2 style="margin:0">부문별 매출총이익률 (%)</h2>
+    <div class="tabs"><span class="active">2026 3분기</span><span>전 분기 대비</span></div>
+  </div>
+  <div class="mini-chart-grid">
+    <div class="mini-chart">
+      <h3>자동차 마진, 크레딧 제외 (%)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="자동차 마진 크레딧 제외">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-revenue" x="60" y="41" width="60" height="99" rx="4"/>
+        <text class="bar-label" x="90" y="35" text-anchor="middle">16.3%</text>
+        <text class="axis-label" x="90" y="158" text-anchor="middle">2분기</text>
+        <rect class="bar-positive" x="180" y="30" width="60" height="110" rx="4"/>
+        <text class="bar-label" x="210" y="24" text-anchor="middle">18.1%</text>
+        <text class="axis-label" x="210" y="158" text-anchor="middle">3분기</text>
+      </svg>
+    </div>
+    <div class="mini-chart">
+      <h3>에너지 마진 (%)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="에너지 마진">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-revenue" x="60" y="72" width="60" height="68" rx="4"/>
+        <text class="bar-label" x="90" y="66" text-anchor="middle">20.4%</text>
+        <text class="axis-label" x="90" y="158" text-anchor="middle">2분기</text>
+        <rect class="bar-positive" x="180" y="30" width="60" height="110" rx="4"/>
+        <text class="bar-label" x="210" y="24" text-anchor="middle">33.1%</text>
+        <text class="axis-label" x="210" y="158" text-anchor="middle">3분기</text>
+      </svg>
+    </div>
+    <div class="mini-chart">
+      <h3>서비스·기타 마진 (%)</h3>
+      <svg viewBox="0 0 300 180" role="img" aria-label="서비스 기타 마진">
+        <line class="grid" x1="10" x2="290" y1="30" y2="30"/>
+        <line class="grid" x1="10" x2="290" y1="85" y2="85"/>
+        <line class="zero" x1="10" x2="290" y1="140" y2="140"/>
+        <rect class="bar-revenue" x="60" y="42" width="60" height="98" rx="4"/>
+        <text class="bar-label" x="90" y="36" text-anchor="middle">14.1%</text>
+        <text class="axis-label" x="90" y="158" text-anchor="middle">2분기</text>
+        <rect class="bar-positive" x="180" y="30" width="60" height="110" rx="4"/>
+        <text class="bar-label" x="210" y="24" text-anchor="middle">15.9%</text>
+        <text class="axis-label" x="210" y="158" text-anchor="middle">3분기</text>
+      </svg>
+    </div>
+  </div>
+  <div class="note">세 차트는 각각 자기 최댓값을 기준으로 막대 높이를 잡았다. 차트 사이 높이는 비교할 수 없다.</div>
+</section>
+
+<section class="card">
+  <h2>이번 분기 실적</h2>
+  <table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>차량 인도</td><td>2분기 연속 48만 대 초과. 수주 잔고 4년 만에 최고, 인도는 생산이 제약.</td></tr>
+    <tr><td>자동차 마진(크레딧 제외)</td><td><span class="tag-up">16.3% → 18.1%</span> (전 분기 대비). APAC 인도 비중 증가 덕. 원자재 가격과 금리는 부담.</td></tr>
+    <tr><td>에너지</td><td>저장 설치 13.7GWh(역대 2위). 마진 <span class="tag-up">20.4% → 33.1%</span>. 관세 환급 인식과 보증 충당금 환입이 주된 요인.</td></tr>
+    <tr><td>서비스·기타 마진</td><td><span class="tag-up">14.1% → 15.9%</span> (역대 최고). 슈퍼차저·보험 등이 강했음.</td></tr>
+    <tr><td>FSD</td><td>북미 인도 차량의 75% 이상이 인도 시점에 유료 FSD 구독 가입(2분기보다 약 20% 높음). 유료 고객 170만 명 초과, 처음으로 절반이 구독.</td></tr>
+    <tr><td>영업비용</td><td>전 분기 대비 증가. SI(AI) 개발 감가상각, 칩 개발, 옵티머스·메가팩 3·세미 양산 준비 비용 때문. 신제품 상용화 전까지 계속 증가 예상.</td></tr>
+    <tr><td>순이익 영향</td><td>스페이스X 보유분 평가손 1억 4,200만 달러, 비트코인 평가이익 약 2억 9,000만 달러.</td></tr>
+    <tr><td>현금</td><td>잉여현금흐름 +15억 달러 초과, 현금·투자 잔액 450억 달러 초과.</td></tr>
+  </table>
+</section>
+
+<section class="card">
+  <h2>가이던스 (지난 분기 대비 변화)</h2>
+  <ul>
+    <li>올해 CapEx 약 200억 달러로 수정(전 분기 가이던스 수치는 폴더에 없음). 주로 영업현금흐름으로 충당. CapEx는 향후 수년간 계속 확대.</li>
+    <li>최대 300억 달러 차입 가능 한도 확보. 올해(역년)는 인출 계획 없음.</li>
+    <li>영업비용은 신제품 상용화 때까지 계속 늘어날 전망.</li>
+    <li>매출·이익 수치 가이던스는 이번 콜에서 언급되지 않았다.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>주목할 만한 언급</h2>
+  <ul>
+    <li>FSD 유럽 승인: 여러 나라에서 승인됐고, EU 전체 승인은 "몇 달 안, 1분기를 넘기면 놀랄 것"이라고 함(머스크, 경영진이 통제하지 못하는 시점이라고 단서).</li>
+    <li>2030년경 연 500만 대 생산 목표에 "좋은 기회가 있다". 세미 트럭 3분기 양산 시작, 로드스터 데모 진행.</li>
+    <li>메가팩은 2027년 물량이 거의 매진. 자체 LFP 배터리 탑재 메가팩 인도 시작. 데이터센터 수요가 극심하다고 함.</li>
+    <li>로보택시: 무감독 누적 주행거리가 분기 중 8배, 주간 두 자릿수 성장. 오스틴 사이버캡 차량 수는 출시 후 약 한 달 만에 10배. 다음 달 댈러스 출시 예정. 현재 6개 도시 운영.</li>
+    <li>옵티머스: 프리몬트 고속 라인에서 초기 생산 시작. 주 2만 대 수준 도달까지 최소 1년 이상. 외부 고객 인도는 내년 말 무렵. AI 5 칩 탑재는 내년 4월 무렵 목표. 기대치를 낮추려 한다고 직접 말함.</li>
+    <li>테라팹: 오스틴 연구용 팹 장비 설치를 내년 상반기 시작, 첫 시험 칩은 5~6월 무렵. 유의미한 양산은 2028년 3분기(전사 안에서 "2028년 2분기"라는 질문도 나왔음). 투자 규모는 "수백억 달러 이상, 장기적으로 1,000억 달러 초과".</li>
+    <li>스페이스X 합병 질문은 받지 않겠다고 사전 공지. 머스크는 전날 할 말은 다 했다고만 말함.</li>
+  </ul>
+</section>
+
+<section class="card" id="qna">
+  <h2>Q&amp;A 세션 — 오간 질문과 답변</h2>
+  <div class="note" style="margin:0 0 10px">총 21개 질문(say.com 투자자 질문 7개 + 애널리스트 7명이 각 2개씩 14개). 주요 주제: 로보택시·사이버캡, 옵티머스, FSD 경쟁과 수익화, 테라팹, 에너지, 생산 능력.</div>
+
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 아쇼크 엘루스와미 <span class="topic">사이버캡</span></div>
+    <p class="q">Q. 사이버캡 운영이 오스틴 너머로 어떻게 확장되나? NHTSA 안전 검토가 열려 있는 상황에서 텍사스 밖 규제 경로는?</p>
+    <p class="a">A. 사이버캡은 다른 차량 데이터를 학습해 만들었고 AI 확장성이 좋다. 오스틴에 먼저 나온 것은 차량이 있어서일 뿐이며, 다음 달 댈러스에 출시하고 같은 소프트웨어를 모델 Y 로보택시와 함께 여러 도시로 넓힌다. NHTSA 검토에 대한 직접 답은 없었다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 머스크, 엘루스와미 <span class="topic">옵티머스</span></div>
+    <p class="q">Q. 옵티머스 학습 데이터를 크라우드소싱하는 것과 내부 "옵티머스 아카데미" 방식 중 무엇이 낫나? 데이터가 병목인가?</p>
+    <p class="a">A. 크라우드소싱은 문제가 아니라고 했다. AI 구조를 더 다듬어야 하고, 1만~2만 대의 로봇을 만들어 스스로 놀며 배우게(자기 대국) 해야 한다고 설명했다. 자동차와 달리 데이터를 모을 대규모 보유 차량이 없다. 한 달쯤 뒤 사전 프로그래밍이 아닌 영상을 공개할 수 있고, AI 5 칩 통합은 내년 4월 무렵이다. 초기 고객은 위험하고 반복적인 산업용 작업이다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 엘루스와미 <span class="topic">FSD</span></div>
+    <p class="q">Q. 고객 차량의 무감독 FSD는 언제 가능한가?</p>
+    <p class="a">A. 사이버캡과 모델 Y의 소프트웨어는 같고 곧 V15로 고객에게 배포된다. 고객 차량을 지오펜스와 플릿 관리에 편입하는 것이 남은 요건이며, 내년 2분기 무렵 첫 고객 차량을 로보택시 플릿에 넣을 수 있을 것으로 본다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 라스 모래비, 머스크 <span class="topic">사이버캡</span></div>
+    <p class="q">Q. 사이버캡은 언제 고객이 구매·소유할 수 있나?</p>
+    <p class="a">A. 올해 말까지 고객에게 인도하려 하지만 현재 생산분은 모두 자체 로보택시 플릿으로 간다. 머스크는 사이버캡이 주로 서비스형 운송으로 제공되고 대부분 테슬라 소유가 될 것이라고 덧붙였다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 태니자 <span class="topic">단위 경제성</span></div>
+    <p class="q">Q. 유료 로보택시 마일당 비용과 옵티머스 대당 비용은?</p>
+    <p class="a">A. 로보택시는 가동률이 개선 중이나 목표인 마일당 0.30달러에는 아직 못 미치고, 경로는 보인다고 했다. 옵티머스 비용은 설계 성숙에 따라 잘 추적되고 있지만 설계가 계속 바뀌어 확정하기는 이르며, 사이버캡 비용 수준에 가까워지는 추세다. 구체적 수치는 없었다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 엘루스와미 <span class="topic">FSD 지도</span></div>
+    <p class="q">Q. FSD가 외부 지도에 의존하는 문제(속도 제한, 주차, 경로)를 왜 자체 지도로 해결하지 않나?</p>
+    <p class="a">A. 맞는 지적이라며 AI 기반 신규 지도·내비게이션 구조를 만들고 있다고 답했다. 음성 연동과 개인 선호 학습이 들어가며, V15에서 출발·도착 구간부터 적용하고 몇 달에 걸쳐 내비게이션 전반을 대체한다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">say.com 투자자 질문 → 모래비 <span class="topic">생산</span></div>
+    <p class="q">Q. 기존 공장 생산 속도는 어느 정도이고 새 공장을 지을 계획이 있나?</p>
+    <p class="a">A. 공장들은 이번 분기 기록적인 속도로 가동 중이고 지난 1년여의 투자 효과가 나오기 시작했다. 오스틴 사이버캡 증산, 베를린 확장 허가 신청, 레노 세미 공장 가동을 언급하며 새 공장을 짓고 있고 2030년 500만 대 목표를 유지한다고 했다. 현재 생산 대수는 말하지 않았다.</p>
+  </div>
+
+  <div class="qa">
+    <div class="who">톰 (RBC, 전사 표기는 "Speaker 5") → 태니자, 엘루스와미 <span class="topic">FSD 경쟁</span></div>
+    <p class="q">Q. FSD 부착률이 높아 다른 완성차 업체가 엔비디아·퀄컴과 비슷한 L2+ 제품을 내놓으면 FSD 가격이 떨어질 위험은 없나?</p>
+    <p class="a">A. 소프트웨어를 풀기가 쉽다고 보는 것이 오해라고 답했다. 처음 90%와 데모는 쉽지만 롱테일(수백만 마일 무사고 수준)이 매우 어려워 따라오기 어렵다고 했다. 미국 매장 방문객이 FSD 시승부터 요청한다는 사례도 들었다. 가격 영향에 대한 직접적인 답은 없었다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">톰 (RBC) → 태니자 <span class="topic">중국 FSD</span></div>
+    <p class="q">Q. 중국에서도 자율주행이 기본 사양인데, 중국 업체도 같은 제품을 못 만든다고 보나, 아니면 가격 구조가 달라지나?</p>
+    <p class="a">A. 지금은 어느 중국 업체도 기술 격차를 따라오지 못했다고 봤다. 중국 규제 당국과 FSD 승인을 협의 중이며 FSD와 로보택시 안전 보고서를 공개했다고 했다. 가격 구조 변화에 대해서는 답하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에마뉘엘 로스너 (Wolfe) → 태니자, 머스크 <span class="topic">로보택시 수익성</span></div>
+    <p class="q">Q. 무감독 주행거리가 주 15%씩 늘면 연말 1,000만 마일을 넘을 텐데, 이를 매출·수익으로 환산하면? 매출총이익이 나려면 몇 마일이 필요한가?</p>
+    <p class="a">A. 지수 성장으로 2027년에 매출과 이익의 의미 있는 부분이 될 것이라고 했다. 머스크는 이번 분기에는 영향이 없고 2분기부터 눈에 띄며 내년 3~4분기에 크게 중요해질 것이라고 덧붙였다. 손익분기 마일 수는 제시하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에마뉘엘 로스너 (Wolfe) → 태니자, 모래비 <span class="topic">사이버캡 증산</span></div>
+    <p class="q">Q. 사이버캡 라인 능력이 연 12만 5천 대 이상으로 알려졌는데 증산 곡선은?</p>
+    <p class="a">A. 제조팀은 가장 확장하기 쉬운 제품 중 하나로 본다고 했다. 부품이 다른 어느 차량보다 50% 적고, 공시된 능력은 현재 가동할 수 있는 속도이며 실제 라인 능력은 훨씬 높다. 지금은 로보택시 서비스가 필요한 만큼 만들고 있고, 병목은 규제 승인이라고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">앤드루 (Morgan Stanley, "Speaker 7") → 머스크 <span class="topic">에너지</span></div>
+    <p class="q">Q. 메가팩 수요가 강한데, 분산 전력과 분산 컴퓨트에서 테슬라의 역할은? 지난 분기 언급한 메가팟 제품은 어떻게 구상하나?</p>
+    <p class="a">A. 아직 초기라 전체 규모를 알 수 없고, 1분기 말~2분기 무렵에 더 감이 올 것이라고 했다. 잠재력은 크지만 얼마나 큰지는 말하기 어렵다며 답을 아꼈다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">앤드루 (Morgan Stanley) → 태니자, 엘루스와미 <span class="topic">로보택시 병목</span></div>
+    <p class="q">Q. 확장의 병목이 규제인가, 소프트웨어는 대부분 해결됐나?</p>
+    <p class="a">A. 소프트웨어 과제가 아직 남았다고 했다. 서비스 시간을 오전 6시~오후 9시에서 밤 11시, 곧 새벽 2시까지 넓히는 중이며 올해 안에 24시간 운영, 고속도로·고속 주행, 다양한 기상 조건을 열 계획이다. 안전 사고 제로가 원칙이다. 규제 이슈는 1~2분기쯤 본격화될 수 있다고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에디슨 (Deutsche Bank, "Speaker 8") → 머스크, 태니자 <span class="topic">테라팹</span></div>
+    <p class="q">Q. 테라팹 목표 시점까지 필요한 자본과 지켜볼 이정표는?</p>
+    <p class="a">A. 2028년 초까지 장비에만 수백억 달러 이상, 장기적으로 1,000억 달러를 넘을 것이라고 했다. 테슬라와 스페이스X가 어떻게 비용을 나눌지는 정리 중이다. 연구용 팹 장비는 대부분 이미 발주했고, 본격 양산은 2028년 말로 "팹 기준으로는 매우 빠르다"고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">에디슨 (Deutsche Bank) → 머스크, 콘스탄티노스(회사 대표) <span class="topic">옵티머스 설계</span></div>
+    <p class="q">Q. 옵티머스에서 아직 설계가 바뀌는 곳은 어디인가? 손이 문제인가?</p>
+    <p class="a">A. 손이 가장 어려운 하드웨어 영역이라고 했다. 전기기계 시스템 대부분은 수렴했지만 손과 손가락의 내구성·감각 센서·맞춤 기어가 과제다. 머스크는 AI 5와 소프트웨어, 전기기계 숙련도가 곱해져 가치가 기하급수로 커질 것이며 언젠가 지구에 사람보다 휴머노이드가 많아질 것이라고 했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">알렉스 페리 (Bank of America) → 태니자, 머스크 <span class="topic">로보택시 가격</span></div>
+    <p class="q">Q. 로보택시 가격이 경쟁 승차공유·로보택시보다 낮은데, 구조적 비용 우위로 점유율을 뺏으려는 장기 계획인가?</p>
+    <p class="a">A. 승차공유에는 운전자가 있고 테슬라는 차를 직접 만들어 비용 구조가 다르다고 했다. 목표는 모든 종류의 운송을 장악하는 것이라고 했고, 머스크는 정부가 막지 않는 한 허용되는 나라의 승객 마일 다수를 테슬라가 맡게 될 것이라고 단언했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">알렉스 페리 (Bank of America) → 엘루스와미 <span class="topic">주행거리 성장</span></div>
+    <p class="q">Q. 무감독 주행거리 주간 성장이 연말까지 두 자릿수로 이어지나? 사이버캡과 FSD 안전 검증의 기여도, 사이버캡이 플릿 다수가 될지는?</p>
+    <p class="a">A. 앞으로도 성장이 이어질 것이며 특별한 걸림돌이 안 보인다고 했다. 수개월 안에 수백만 대 규모로 가는 경로가 보이고, 이는 수년간의 종단간 신경망 투자와 V15의 결과라고 설명했다. 플릿 구성에서 사이버캡 비중은 직접 답하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">피에르 페라귀 (New Street) → 태니자 <span class="topic">FSD 수익화</span></div>
+    <p class="q">Q. 미국 판매 차의 75%가 FSD를 달아 차량당 수명 이익이 두 배 이상이 되고 FSD 연간 반복 매출이 10억 달러에 근접한다고 보는데 맞나? 공개할 계획은?</p>
+    <p class="a">A. 제시한 수치가 맞다고 확인했다. 규모가 커지면 매출뿐 아니라 다른 핵심 지표도 공개하겠다고 했다. 정확한 ARR 수치는 말하지 않았다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">피에르 페라귀 (New Street) → 태니자 <span class="topic">FSD 이탈률</span></div>
+    <p class="q">Q. 월 구독의 3~6개월 유지율과 이탈 비율은?</p>
+    <p class="a">A. 이탈률 등은 추후 공유하겠다고 했다. 신규 국가 추가와 무료 체험이 있어 지금 내기 어렵다고 설명하며, 북미 75%는 모든 차량이 한 달 무료 FSD를 받는데도 가입한 비율임을 강조했다. 유지율은 공개하지 않아 답을 피한 셈이다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">콜린 러시 (Oppenheimer) → 머스크, 태니자 <span class="topic">옵티머스 생산</span></div>
+    <p class="q">Q. 손이 완성되지 않았어도 옵티머스 생산을 늘려 학습을 시작할 전략은?</p>
+    <p class="a">A. 이미 그렇게 하고 있다고 답했다. 프리몬트 대형 라인, 공급망, 설계 수정, AI 소프트웨어를 동시에 진행 중이다. 태니자는 오스틴에 더 큰 로봇 공장을 짓기 시작했다고 덧붙였다. 머스크는 고객 인도(내년 말경) 시점에 경쟁할 만한 로봇이 없을 것이라고 말했다.</p>
+  </div>
+  <div class="qa">
+    <div class="who">콜린 러시 (Oppenheimer) → 머스크 <span class="topic">반도체·CapEx</span></div>
+    <p class="q">Q. 반도체 설비 공급을 공급사와 어떻게 조율하며 CapEx에 어떻게 반영되나?</p>
+    <p class="a">A. 지금은 영향이 크지 않고 올해 CapEx는 예상보다 조금 낮게 끝난다고 했다. 내년에는 의미가 커지고 2028년에는 수백억 달러 규모로 눈에 띄게 늘 것이라고 했다.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>내 질문에 비춰 본 메모</h2>
+  <ul>
+    <li><b>지난 분기에 한 말이 이뤄졌는가:</b> 폴더에 없음(지난 분기 콜 요약이 없다). 이번 콜 안에서는 "영업비용이 계속 늘어난다"는 기존 안내가 맞았다고 CFO가 확인했고, 지난 분기에 언급한 메가팟은 "아직 초기, 1분기 말~2분기에 감이 올 것"이라는 답에 머물렀다.</li>
+    <li><b>성장률·가이던스가 지난 분기보다 어떻게 달라졌는가:</b> 마진은 자동차 +1.8%p, 에너지 +12.7%p, 서비스·기타 +1.8%p(모두 계산한 값). 에너지 개선은 관세 환급과 보증 충당금 환입이 크게 기여해 일회성이 섞여 있다. 올해 CapEx 가이던스는 약 200억 달러로 수정했으나 이전 수치는 폴더에 없음. 이번 분기 매출 성장률은 콜에서 언급되지 않아 이 요약에 없다.</li>
+    <li><b>위험:</b> 생산 제약(수요가 공급을 초과), 원자재 가격과 금리 부담, 영업비용 증가와 대규모 CapEx(수년간 확대), 규제 승인 시점(FSD 유럽·중국, 로보택시), 옵티머스 일정 지연 가능성, 테라팹의 대규모 자본 부담, 에너지 마진의 일회성 요인.</li>
+  </ul>
+  <div class="note">이 요약은 어닝콜 내용을 정리한 것이며 투자 조언이 아니다.</div>
+</section>
+
+<footer>생성 2026-11-25 · 보안 수준 사내 · 숫자는 원문과 대조해서 확인할 것</footer>
+</div>
+</body>
+</html>
